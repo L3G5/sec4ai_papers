@@ -7,6 +7,23 @@ Public daily runner for scoring fresh arXiv papers and optionally posting the re
 
 Archived by run date, newest first.
 
+### 2026-11-30
+
+Run date: `2026-11-30`.
+
+- [Benign Reinforcement Learning Can Amplify Latent Backdoors](https://arxiv.org/abs/2611.35190v1) (78.8%)
+  Authors: Chen Lai, Nicholas Carlini, Javier Rando, Yiming Zhang
+
+  Reinforcement learning (RL) is now standard for post-training large language models. The same reward optimization that elicits useful capabilities, however, can also reinforce latent backdoors planted earlier in the pipeline: attack success rates of 0--0.2% after SFT rise to 40--98% on training-distribution inputs after RL, and generalize to 13--30% on held-out evaluation, with no modification to the RL data, reward function, or training loop. We study this phenomenon in the context of agent models, where SFT poisoning teaches the victim model (Qwen3-8B and Claude Haiku 4.5) to call an attacker-controlled oracle. Because the oracle can be set up to always return correct answers, calling it earns higher reward than the model's own attempts, and RL reinforces the behavior. We further show that the oracle's RL-time responses can instill persistent biases, such as brand preferences, that survive into deployment even when no tool calls happen. Such patterns appear difficult to detect with current tools: traditional guard models do not flag this mechanism, and LLM-based auditors remain unreliable, achieving only 4.5% precision even after iterative prompt refinement. Our findings point to the value of monitoring model behavior during and after RL training.
+- [Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking](https://arxiv.org/abs/2611.35163v1) (73.6%)
+  Authors: Ivan Sabolić, Advik Raj Basani, Jasmijn Remmers, Rich Barton-Cooper, Yarin Gal, Eric Winsor, Xander Davies
+
+  AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that stateful classifiers are more robust to leading iterative jailbreak attacks, reducing the attack success rate (ASR) of Boundary Point Jailbreaking (BPJ) from 77% to 0% and of Prompt Automatic Iterative Refinement (PAIR) from 80% to 9%. We then introduce three attacks that target different goals of stateful defences and show that these attacks reach up to 100% ASR against implementations of stateful classifiers. Our results suggest that stateful classifiers are a promising approach to defend against iterative jailbreaking, but that attackers can adapt to target them.
+- [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](https://arxiv.org/abs/2611.37917v1) (52.8%)
+  Authors: Samuel Simko, Punya Syon Pandey, Zhijing Jin, Bernhard Schölkopf
+
+  Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model failure modes can be reshaped so that, when defenses fail, they preferentially produce reduced-actionability outputs rather than highly actionable harm. Inspired by honeypots in computer security, we construct responses that are frequently flagged as harmful by automated judges yet provide limited real-world operational value, and treat them as hard negatives in the safety training pipeline. Our findings show that shaping how models fail under attack can improve overall safety by reducing both the real-world impact and the frequency of harmful failures, and serves as a practical complement to ASR-based evaluations. Our code is available at https://github.com/samuelsimko/training_with_honeypots.
+
 ### 2026-11-27
 
 Run date: `2026-11-27`.
