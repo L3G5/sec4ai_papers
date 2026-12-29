@@ -7,6 +7,15 @@ Public daily runner for scoring fresh arXiv papers and optionally posting the re
 
 Archived by run date, newest first.
 
+### 2026-12-29
+
+Run date: `2026-12-29`.
+
+- [Do Language Models Reassess Safety When the Task Changes?](https://arxiv.org/abs/2612.44404v1) (84.7%)
+  Authors: Jincheng Ying, Yinhao Xiao, Wenlin Li, Minghui Xu, Xiuzhen Cheng, Wencheng Yang
+
+  Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that activity. Recent studies have shown that jailbreak attacks can bypass these safeguards. By rephrasing a request or introducing it gradually over multiple turns, attackers can induce aligned LLMs to generate harmful content they would otherwise refuse to provide. In this paper, we show that LLMs can fail to reassess the safety of a request when users switch tasks between turns. We exploit this vulnerability in a two-turn black-box attack that first asks the model to translate a question and then asks it to answer that question. We evaluate our attack on 313 requests from StrongREJECT. With identical user prompts across models, our attack achieves an average attack success rate (ASR) of 72.0% across 13 open-weight LLMs. Across five hosted API configurations, ASRs range from 0.6% to 97.1% and average 37.5%. To investigate why this vulnerability arises, we isolate the effect of task switching in controlled experiments and examine how the attack affects risk-related activations before generation. We also present two potential mitigations for this vulnerability, one based on explicit safety instructions in the system prompt and the other on multi-turn safety training. Both reduce ASR on the two models tested, with training yielding larger reductions.
+
 ### 2026-12-28
 
 Run date: `2026-12-28`.
