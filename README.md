@@ -7,6 +7,15 @@ Public daily runner for scoring fresh arXiv papers and optionally posting the re
 
 Archived by run date, newest first.
 
+### 2026-12-31
+
+Run date: `2026-12-31`.
+
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](https://arxiv.org/abs/2612.47713v1) (77.4%)
+  Authors: Haitao Su, Xikai Xiong, Zhongwen Li, Jingyu Bao, Yue Qin, Baojun Liu, Xin Miao, Zhimin Cao, Yuan Zhou
+
+  Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them either allows risky actions to proceed or hinders legitimate task execution. These failures arise primarily because agents either disregard or misinterpret the guardrail's verdict. We develop HeadNote, which derives effect-oriented rules from reported incidents, hardens them against effect-preserving rewrites through counterexample-guided refinement, and augments each denial message with an agent-steer prompt that curbs evasion without disrupting legitimate work. With one rule set that transfers across agents, benchmarks, and harnesses, HeadNote lies on the Pareto front of safety, utility, and cost against five baselines in all five settings we test. On RedCode, for example, HeadNote cuts the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode from 49.7% to 7.8%, below every baseline.
+
 ### 2026-12-30
 
 Run date: `2026-12-30`.
