@@ -7,6 +7,19 @@ Public daily runner for scoring fresh arXiv papers and optionally posting the re
 
 Archived by run date, newest first.
 
+### 2027-01-01
+
+Run date: `2027-01-01`.
+
+- [Failed Jailbreaks Can Still Break Your LLM](https://arxiv.org/abs/2612.49454v1) (94.1%)
+  Authors: Chengzhi Martin Hu, Yan Scholten, Stephan Günnemann, Leo Schwinn
+
+  Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.
+- [VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting](https://arxiv.org/abs/2612.49728v1) (64.6%)
+  Authors: Haotian Luo, Linxi Jiang, Xinyou Huang, Zhijie Liu, Zhiqiang Lin
+
+  Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agents discover vulnerabilities in practice. We present VulnCage-Web, a platform for evaluating agentic white-box web vulnerability discovery that builds realistic tasks from disclosed CVEs and scores agents on them automatically, so it can keep refreshing its tasks with newly disclosed CVEs. It centers on a general oracle that reliably verifies exploits of any CVE, which lets it confirm which CVEs coexist in an application and score agents' submissions faithfully. Evaluating Claude Code with four frontier models on the first release of VulnCage-Web, we find that even the best agent exploits only 36.2% of the CVEs. Our further analysis of where agents fail offers several insights for improving LLM agents in web vulnerability discovery.
+
 ### 2026-12-31
 
 Run date: `2026-12-31`.
